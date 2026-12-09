@@ -1,0 +1,1167 @@
+{
+  "edition": "walk-v1",
+  "fingerprint": "e6bd8e75f1bf690343032c75d8c8196428ecf09596bf6fc321d2ba72250209ec",
+  "verdict": "failed",
+  "passed": false,
+  "blocks": 19,
+  "notices": 0,
+  "sheet": {
+    "edition": "walk-v1",
+    "zone": "bridge",
+    "from": 6,
+    "to": 18,
+    "cellTicks": 1,
+    "maxDelta": 40,
+    "tolerance": 0,
+    "startColours": {},
+    "endColours": {},
+    "budget": {
+      "north": 180
+    },
+    "curve": [
+      {
+        "at": 6,
+        "colour": [
+          255,
+          0,
+          0
+        ]
+      },
+      {
+        "at": 7,
+        "colour": [
+          235,
+          20,
+          0
+        ]
+      },
+      {
+        "at": 8,
+        "colour": [
+          215,
+          45,
+          0
+        ]
+      },
+      {
+        "at": 9,
+        "colour": [
+          190,
+          65,
+          0
+        ]
+      },
+      {
+        "at": 10,
+        "colour": [
+          170,
+          85,
+          0
+        ]
+      },
+      {
+        "at": 11,
+        "colour": [
+          150,
+          105,
+          0
+        ]
+      },
+      {
+        "at": 12,
+        "colour": [
+          130,
+          130,
+          0
+        ]
+      },
+      {
+        "at": 13,
+        "colour": [
+          105,
+          150,
+          0
+        ]
+      },
+      {
+        "at": 14,
+        "colour": [
+          85,
+          170,
+          0
+        ]
+      },
+      {
+        "at": 15,
+        "colour": [
+          65,
+          190,
+          0
+        ]
+      },
+      {
+        "at": 16,
+        "colour": [
+          40,
+          215,
+          0
+        ]
+      },
+      {
+        "at": 17,
+        "colour": [
+          20,
+          235,
+          0
+        ]
+      },
+      {
+        "at": 18,
+        "colour": [
+          0,
+          255,
+          0
+        ]
+      }
+    ],
+    "fixture": "arch",
+    "startColour": [
+      255,
+      0,
+      0
+    ],
+    "endColour": [
+      0,
+      255,
+      0
+    ],
+    "oldGroup": "paper",
+    "newGroup": "thread"
+  },
+  "scores": [
+    {
+      "producer": "paper",
+      "title": "bridge-alt",
+      "fingerprint": "1da3886a187ad26bbcf5c6d340bedda836c66e548e738fe39400d64d00bf7f05",
+      "fixtures": [
+        "arch"
+      ]
+    },
+    {
+      "producer": "paper",
+      "title": "bridge-old",
+      "fingerprint": "18cbea205fa51b8ace480c9c248e95d7307226a0a9f84f384db9e8727f5bca31",
+      "fixtures": [
+        "arch",
+        "rail"
+      ]
+    },
+    {
+      "producer": "thread",
+      "title": "bridge-new",
+      "fingerprint": "cd9b36f316cfb6f9ba6175cb72588cbd1dac18123c5805e4a195dd3ea19dbed3",
+      "fixtures": [
+        "arch"
+      ]
+    }
+  ],
+  "correspondence": {
+    "old": null,
+    "new": {
+      "producer": "thread",
+      "title": "bridge-new",
+      "fingerprint": "cd9b36f316cfb6f9ba6175cb72588cbd1dac18123c5805e4a195dd3ea19dbed3",
+      "fixtures": [
+        "arch"
+      ]
+    },
+    "candidates": [
+      {
+        "producer": "paper",
+        "title": "bridge-alt",
+        "fingerprint": "1da3886a187ad26bbcf5c6d340bedda836c66e548e738fe39400d64d00bf7f05",
+        "fixtures": [
+          "arch"
+        ]
+      },
+      {
+        "producer": "paper",
+        "title": "bridge-old",
+        "fingerprint": "18cbea205fa51b8ace480c9c248e95d7307226a0a9f84f384db9e8727f5bca31",
+        "fixtures": [
+          "arch",
+          "rail"
+        ]
+      },
+      {
+        "producer": "thread",
+        "title": "bridge-new",
+        "fingerprint": "cd9b36f316cfb6f9ba6175cb72588cbd1dac18123c5805e4a195dd3ea19dbed3",
+        "fixtures": [
+          "arch"
+        ]
+      }
+    ],
+    "unique": false,
+    "reasons": [
+      "old role is not unique: paper/bridge-alt, paper/bridge-old"
+    ]
+  },
+  "curve": {
+    "points": [
+      {
+        "at": 6,
+        "colour": [
+          255,
+          0,
+          0
+        ]
+      },
+      {
+        "at": 7,
+        "colour": [
+          235,
+          20,
+          0
+        ]
+      },
+      {
+        "at": 8,
+        "colour": [
+          215,
+          45,
+          0
+        ]
+      },
+      {
+        "at": 9,
+        "colour": [
+          190,
+          65,
+          0
+        ]
+      },
+      {
+        "at": 10,
+        "colour": [
+          170,
+          85,
+          0
+        ]
+      },
+      {
+        "at": 11,
+        "colour": [
+          150,
+          105,
+          0
+        ]
+      },
+      {
+        "at": 12,
+        "colour": [
+          130,
+          130,
+          0
+        ]
+      },
+      {
+        "at": 13,
+        "colour": [
+          105,
+          150,
+          0
+        ]
+      },
+      {
+        "at": 14,
+        "colour": [
+          85,
+          170,
+          0
+        ]
+      },
+      {
+        "at": 15,
+        "colour": [
+          65,
+          190,
+          0
+        ]
+      },
+      {
+        "at": 16,
+        "colour": [
+          40,
+          215,
+          0
+        ]
+      },
+      {
+        "at": 17,
+        "colour": [
+          20,
+          235,
+          0
+        ]
+      },
+      {
+        "at": 18,
+        "colour": [
+          0,
+          255,
+          0
+        ]
+      }
+    ],
+    "checked": 13,
+    "truncated": 0
+  },
+  "cells": [
+    {
+      "tick": 6,
+      "colours": {
+        "arch": [
+          255,
+          0,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {}
+    },
+    {
+      "tick": 7,
+      "colours": {
+        "arch": [
+          255,
+          0,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-alt/wash",
+          "paper/bridge-old/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 8,
+      "colours": {
+        "arch": [
+          255,
+          0,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-alt/wash",
+          "paper/bridge-old/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 9,
+      "colours": {
+        "arch": [
+          255,
+          0,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-alt/wash",
+          "paper/bridge-old/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 10,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-alt/wash",
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 255,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 11,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 12,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 13,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 14,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 15,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 16,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 17,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          255,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": [
+          "paper/bridge-old/edge"
+        ]
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 0
+      }
+    },
+    {
+      "tick": 18,
+      "colours": {
+        "arch": [
+          255,
+          255,
+          0
+        ],
+        "rail": [
+          0,
+          0,
+          0
+        ]
+      },
+      "tracks": {
+        "arch": [
+          "paper/bridge-old/wash",
+          "thread/bridge-new/wash"
+        ],
+        "rail": []
+      },
+      "delta": {
+        "arch": 0,
+        "rail": 255
+      }
+    }
+  ],
+  "endpoints": [
+    {
+      "tick": 6,
+      "fixture": "arch",
+      "role": "start",
+      "expected": [
+        255,
+        0,
+        0
+      ],
+      "actual": [
+        255,
+        0,
+        0
+      ],
+      "ok": true
+    },
+    {
+      "tick": 18,
+      "fixture": "arch",
+      "role": "end",
+      "expected": [
+        0,
+        255,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ],
+      "ok": false
+    }
+  ],
+  "findings": [
+    {
+      "code": "correspondence-ambiguous",
+      "dimension": "integrity",
+      "severity": "block",
+      "message": "old role is not unique for group paper: paper/bridge-alt, paper/bridge-old; supply oldTitle to select the transition material",
+      "from": null,
+      "to": null,
+      "actual": [
+        "paper/bridge-alt",
+        "paper/bridge-old"
+      ]
+    },
+    {
+      "code": "load-hard",
+      "dimension": "budget",
+      "severity": "block",
+      "message": "circuit north exceeds the hard budget 140 over [6,10) (load 150)",
+      "from": 6,
+      "to": 10,
+      "circuit": "north",
+      "expected": 140,
+      "actual": 150
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 7 on arch expects 235,20,0 but preview shows 255,0,0",
+      "from": 7,
+      "to": 8,
+      "fixture": "arch",
+      "expected": [
+        235,
+        20,
+        0
+      ],
+      "actual": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 8 on arch expects 215,45,0 but preview shows 255,0,0",
+      "from": 8,
+      "to": 9,
+      "fixture": "arch",
+      "expected": [
+        215,
+        45,
+        0
+      ],
+      "actual": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "code": "continuity-jump",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "colour step on arch between preview cells 9 and 10 is 255 (limit 40)",
+      "from": 9,
+      "to": 10,
+      "fixture": "arch",
+      "expected": 40,
+      "actual": 255
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 9 on arch expects 190,65,0 but preview shows 255,0,0",
+      "from": 9,
+      "to": 10,
+      "fixture": "arch",
+      "expected": [
+        190,
+        65,
+        0
+      ],
+      "actual": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 10 on arch expects 170,85,0 but preview shows 255,255,0",
+      "from": 10,
+      "to": 11,
+      "fixture": "arch",
+      "expected": [
+        170,
+        85,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "load-budget",
+      "dimension": "budget",
+      "severity": "block",
+      "message": "circuit north load over [10,18) is 225 against approved estimate 180",
+      "from": 10,
+      "to": 18,
+      "circuit": "north",
+      "expected": 180,
+      "actual": 225
+    },
+    {
+      "code": "load-hard",
+      "dimension": "budget",
+      "severity": "block",
+      "message": "circuit north exceeds the hard budget 140 over [10,18) (load 225)",
+      "from": 10,
+      "to": 18,
+      "circuit": "north",
+      "expected": 140,
+      "actual": 225
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 11 on arch expects 150,105,0 but preview shows 255,255,0",
+      "from": 11,
+      "to": 12,
+      "fixture": "arch",
+      "expected": [
+        150,
+        105,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 12 on arch expects 130,130,0 but preview shows 255,255,0",
+      "from": 12,
+      "to": 13,
+      "fixture": "arch",
+      "expected": [
+        130,
+        130,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 13 on arch expects 105,150,0 but preview shows 255,255,0",
+      "from": 13,
+      "to": 14,
+      "fixture": "arch",
+      "expected": [
+        105,
+        150,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 14 on arch expects 85,170,0 but preview shows 255,255,0",
+      "from": 14,
+      "to": 15,
+      "fixture": "arch",
+      "expected": [
+        85,
+        170,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 15 on arch expects 65,190,0 but preview shows 255,255,0",
+      "from": 15,
+      "to": 16,
+      "fixture": "arch",
+      "expected": [
+        65,
+        190,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 16 on arch expects 40,215,0 but preview shows 255,255,0",
+      "from": 16,
+      "to": 17,
+      "fixture": "arch",
+      "expected": [
+        40,
+        215,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 17 on arch expects 20,235,0 but preview shows 255,255,0",
+      "from": 17,
+      "to": 18,
+      "fixture": "arch",
+      "expected": [
+        20,
+        235,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "end-provenance",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "at the end of the transition (tick 18) the old or another programme is still active: paper/bridge-old/wash",
+      "from": 17,
+      "to": 18,
+      "actual": [
+        "paper/bridge-old/wash"
+      ],
+      "fixture": "arch"
+    },
+    {
+      "code": "endpoint-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "end preview at 18 on arch is 255,255,0 but the sheet requires 0,255,0",
+      "from": 17,
+      "to": 18,
+      "fixture": "arch",
+      "expected": [
+        0,
+        255,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "code": "curve-colour",
+      "dimension": "coordination",
+      "severity": "block",
+      "message": "curve at tick 18 on arch expects 0,255,0 but preview shows 255,255,0",
+      "from": 18,
+      "to": 18,
+      "fixture": "arch",
+      "expected": [
+        0,
+        255,
+        0
+      ],
+      "actual": [
+        255,
+        255,
+        0
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "from": 6,
+      "to": 18,
+      "dimension": "budget",
+      "codes": [
+        "load-hard"
+      ],
+      "fixtures": [],
+      "circuits": [
+        "north"
+      ],
+      "message": "circuit north exceeds the hard budget 140 over [6,10) (load 150)"
+    },
+    {
+      "from": 7,
+      "to": 18,
+      "dimension": "coordination",
+      "codes": [
+        "curve-colour"
+      ],
+      "fixtures": [
+        "arch"
+      ],
+      "circuits": [],
+      "message": "curve at tick 7 on arch expects 235,20,0 but preview shows 255,0,0"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "dimension": "coordination",
+      "codes": [
+        "continuity-jump"
+      ],
+      "fixtures": [
+        "arch"
+      ],
+      "circuits": [],
+      "message": "colour step on arch between preview cells 9 and 10 is 255 (limit 40)"
+    },
+    {
+      "from": 10,
+      "to": 18,
+      "dimension": "budget",
+      "codes": [
+        "load-budget"
+      ],
+      "fixtures": [],
+      "circuits": [
+        "north"
+      ],
+      "message": "circuit north load over [10,18) is 225 against approved estimate 180"
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "dimension": "coordination",
+      "codes": [
+        "end-provenance"
+      ],
+      "fixtures": [
+        "arch"
+      ],
+      "circuits": [],
+      "message": "at the end of the transition (tick 18) the old or another programme is still active: paper/bridge-old/wash"
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "dimension": "coordination",
+      "codes": [
+        "endpoint-colour"
+      ],
+      "fixtures": [
+        "arch"
+      ],
+      "circuits": [],
+      "message": "end preview at 18 on arch is 255,255,0 but the sheet requires 0,255,0"
+    }
+  ],
+  "load": [
+    {
+      "circuit": "north",
+      "soft": 100,
+      "hard": 140,
+      "peak": 225,
+      "peakTick": 10,
+      "noticeDuration": 0,
+      "blockedDuration": 16,
+      "spans": [
+        {
+          "start": 0,
+          "end": 4,
+          "amount": 90,
+          "state": "normal"
+        },
+        {
+          "start": 4,
+          "end": 10,
+          "amount": 150,
+          "state": "blocked"
+        },
+        {
+          "start": 10,
+          "end": 18,
+          "amount": 225,
+          "state": "blocked"
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "amount": 165,
+          "state": "blocked"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "amount": 75,
+          "state": "normal"
+        }
+      ]
+    },
+    {
+      "circuit": "square",
+      "soft": 60,
+      "hard": 100,
+      "peak": 0,
+      "peakTick": null,
+      "noticeDuration": 0,
+      "blockedDuration": 0,
+      "spans": []
+    }
+  ],
+  "rehearsalOutcome": "blocked",
+  "rehearsalError": null
+}

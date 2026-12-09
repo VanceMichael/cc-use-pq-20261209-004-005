@@ -1,0 +1,15 @@
+{
+  "edition": "walk-v1",
+  "title": "bridge-new",
+  "producer": "thread",
+  "palette": { "green": "#00FF00" },
+  "tracks": [
+    {
+      "fixture": "arch",
+      "label": "wash",
+      "start": 10,
+      "mode": "add",
+      "segments": [ { "ticks": 12, "colour": "green", "level": 63 } ]
+    }
+  ]
+}

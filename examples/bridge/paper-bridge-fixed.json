@@ -1,0 +1,48 @@
+{
+  "edition": "walk-v1",
+  "title": "bridge-old",
+  "producer": "paper",
+  "palette": { "red": "#FF0000" },
+  "tracks": [
+    {
+      "fixture": "arch",
+      "label": "wash",
+      "start": 6,
+      "mode": "add",
+      "segments": [
+        { "ticks": 1, "colour": "red", "level": 63 },
+        { "ticks": 1, "colour": "red", "level": 58 },
+        { "ticks": 1, "colour": "red", "level": 53 },
+        { "ticks": 1, "colour": "red", "level": 47 },
+        { "ticks": 1, "colour": "red", "level": 42 },
+        { "ticks": 1, "colour": "red", "level": 37 },
+        { "ticks": 1, "colour": "red", "level": 32 },
+        { "ticks": 1, "colour": "red", "level": 26 },
+        { "ticks": 1, "colour": "red", "level": 21 },
+        { "ticks": 1, "colour": "red", "level": 16 },
+        { "ticks": 1, "colour": "red", "level": 11 },
+        { "ticks": 1, "colour": "red", "level": 5 }
+      ]
+    },
+    {
+      "fixture": "rail",
+      "label": "edge",
+      "start": 6,
+      "mode": "exclusive",
+      "segments": [
+        { "ticks": 1, "colour": "red", "level": 52 },
+        { "ticks": 1, "colour": "red", "level": 48 },
+        { "ticks": 1, "colour": "red", "level": 44 },
+        { "ticks": 1, "colour": "red", "level": 40 },
+        { "ticks": 1, "colour": "red", "level": 36 },
+        { "ticks": 1, "colour": "red", "level": 32 },
+        { "ticks": 1, "colour": "red", "level": 28 },
+        { "ticks": 1, "colour": "red", "level": 24 },
+        { "ticks": 1, "colour": "red", "level": 20 },
+        { "ticks": 1, "colour": "red", "level": 16 },
+        { "ticks": 1, "colour": "red", "level": 12 },
+        { "ticks": 1, "colour": "red", "level": 8 }
+      ]
+    }
+  ]
+}

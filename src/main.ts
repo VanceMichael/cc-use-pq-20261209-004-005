@@ -6,6 +6,7 @@ import { inspectCoverage } from './rehearsal/coverage.js';
 import { isolateEvidence } from './rehearsal/evidence.js';
 import { packScript } from './file/import.js';
 import { compareRehearsals } from './rehearsal/difference.js';
+import { reviewTransition } from './rehearsal/transition.js';
 import { decodeJson, readAtMost, writeReport } from './file/system.js';
 import { rehearse, scoreCatalogue, summarizeZones, viewAt } from './rehearsal/report.js';
 
@@ -19,6 +20,7 @@ const usage = [
   'npm start -- extract PACK OUT TITLE FROM TO [TRACK...]',
   'npm start -- evidence VENUE FROM TO PACK...',
   'npm start -- compare VENUE BEFORE-PACK... -- AFTER-PACK...',
+  'npm start -- transition VENUE SHEET REPORT PACK...',
 ];
 
 async function packets(paths: string[]): Promise<Buffer[]> {
@@ -105,6 +107,32 @@ async function main([method, ...args]: string[]): Promise<void> {
     const tick = readTick(args[1]);
     const zone = args[2] === 'ALL' ? undefined : code(args[2],'preview zone');
     print(viewAt(rehearse(input,await packets(args.slice(3))),tick,zone));
+    return;
+  }
+  if (method === 'transition' || method === 'handoff' || method === 'crossfade' || method === 'sheet') {
+    if (args.length < 4) {
+      throw new CueError('invalid', 'transition needs VENUE SHEET REPORT and at least one PACK');
+    }
+    const [venuePath, sheetPath, reportPath, ...files] = args;
+    const venue = decodeJson(await readAtMost(venuePath, MAX_VENUE_BYTES));
+    const sheet = decodeJson(await readAtMost(sheetPath, MAX_VENUE_BYTES));
+    const review = reviewTransition(venue, sheet, await packets(files));
+    await writeReport(reportPath, JSON.stringify(review, null, 2) + '\n');
+    print({
+      command: 'transition',
+      verdict: review.verdict,
+      fingerprint: review.fingerprint,
+      path: reportPath,
+      blocks: review.blocks,
+      notices: review.notices,
+      correspondence: review.correspondence.unique ? 'unique' : 'ambiguous',
+      findings: review.findings.map(row => ({ code: row.code, dimension: row.dimension,
+        from: row.from, to: row.to, fixture: row.fixture, circuit: row.circuit, message: row.message })),
+      windows: review.windows,
+    });
+    if (!review.passed) {
+      process.exitCode = 2;
+    }
     return;
   }
   throw new CueError('invalid',usage.join('\n'));

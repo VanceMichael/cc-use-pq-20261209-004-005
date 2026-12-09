@@ -1,0 +1,13 @@
+{
+  "edition": "walk-v1",
+  "circuits": [
+    { "id": "north", "soft": 100, "hard": 140 },
+    { "id": "square", "soft": 60, "hard": 100 }
+  ],
+  "fixtures": [
+    { "id": "arch", "zone": "bridge", "circuit": "north", "channels": [90, 75, 10], "blend": true, "groups": ["paper", "thread"] },
+    { "id": "rail", "zone": "bridge", "circuit": "north", "channels": [60, 65, 15], "blend": false, "groups": ["paper"] },
+    { "id": "tree", "zone": "plaza", "circuit": "square", "channels": [40, 65, 25], "blend": true, "groups": ["thread"] },
+    { "id": "steps", "zone": "plaza", "circuit": "square", "channels": [40, 60, 30], "blend": true, "groups": ["paper", "thread"] }
+  ]
+}

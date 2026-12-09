@@ -1,0 +1,22 @@
+{
+  "edition": "walk-v1",
+  "title": "bridge-old",
+  "producer": "paper",
+  "palette": { "red": "#FF0000" },
+  "tracks": [
+    {
+      "fixture": "arch",
+      "label": "wash",
+      "start": 0,
+      "mode": "add",
+      "segments": [ { "ticks": 20, "colour": "red", "level": 63 } ]
+    },
+    {
+      "fixture": "rail",
+      "label": "edge",
+      "start": 4,
+      "mode": "exclusive",
+      "segments": [ { "ticks": 14, "colour": "red", "level": 63 } ]
+    }
+  ]
+}

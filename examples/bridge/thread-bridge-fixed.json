@@ -1,0 +1,29 @@
+{
+  "edition": "walk-v1",
+  "title": "bridge-new",
+  "producer": "thread",
+  "palette": { "green": "#00FF00" },
+  "tracks": [
+    {
+      "fixture": "arch",
+      "label": "wash",
+      "start": 6,
+      "mode": "add",
+      "segments": [
+        { "ticks": 1, "colour": "green", "level": 0 },
+        { "ticks": 1, "colour": "green", "level": 5 },
+        { "ticks": 1, "colour": "green", "level": 11 },
+        { "ticks": 1, "colour": "green", "level": 16 },
+        { "ticks": 1, "colour": "green", "level": 21 },
+        { "ticks": 1, "colour": "green", "level": 26 },
+        { "ticks": 1, "colour": "green", "level": 32 },
+        { "ticks": 1, "colour": "green", "level": 37 },
+        { "ticks": 1, "colour": "green", "level": 42 },
+        { "ticks": 1, "colour": "green", "level": 47 },
+        { "ticks": 1, "colour": "green", "level": 53 },
+        { "ticks": 1, "colour": "green", "level": 58 },
+        { "ticks": 6, "colour": "green", "level": 63 }
+      ]
+    }
+  ]
+}
